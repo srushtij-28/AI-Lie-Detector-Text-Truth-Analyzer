@@ -9,7 +9,6 @@ statements = [
     "I was working late at the office",
     "You have won a free prize"
 ]
-
 labels = [0,0,1,1,0,1]   # 0 = Truth, 1 = Lie
 
 vectorizer = TfidfVectorizer(stop_words="english")
